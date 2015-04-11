@@ -1,4 +1,4 @@
-{| style="color: white; background-color: red;" width="85%"; align="center"
+{| style="color: red; background-color: white;" width="85%"; align="center"
 | THIS IS A HISTORICAL COPY OF WEBSITE DATED 2010..2013 THAT DOCUMENTS FROM SCRATCH RESEARCH AND DEVELOPMENT OF LIBSWD PROJECT TO SHOW HOW MUCH WORK IT REQUIRED
 |}
 
