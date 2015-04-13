@@ -9,6 +9,12 @@ In order to test LibSWD with external Interface on 32F0308DISCOVERY:
 * Set CN2 to ON/Short to route connector to Target CPU.
 * Solder SB13 to keep ST-LINK in reset state.
 
+Remember to:
+* provide VDD_TARGET to the Interface buffers (to get corret voltage levels).
+* power-down devices before rewire.
+* connect GND signal first.
+* power Target Board with MiniUSB connection.
+
 ## ST-LINK Setup ##
 
 DevelKit comes with on-board debug interface (ST-LINK/V2) working in SWD only mode. This interface may be routed to the Target CPU or external Target via CN3 connector:
