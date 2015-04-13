@@ -1,6 +1,6 @@
 This is a workbench for testing LibSWD on 32F0308DISCOVERY..
 
-# 32F0308DISCOVERY Debug #
+# 32F0308DISCOVERY Setup #
 
 ## ST-LINK Setup ##
 
@@ -17,6 +17,9 @@ DevelKit comes with on-board debug interface (ST-LINK/V2) working in SWD only mo
 * 5: NRST (RESET of target MCU)
 * 6: SWO (Reserved)
 
+## JP2 (Idd) ##
+
+JP2 can be used to measure current consumption by the Target CPU. If you do not intent to measure this current, leave JP2 ON (short-circuit).
 
 # Resources #
 
