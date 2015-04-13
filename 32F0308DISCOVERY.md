@@ -19,7 +19,7 @@ DevelKit comes with on-board debug interface (ST-LINK/V2) working in SWD only mo
 
 ## JP2 (Idd) ##
 
-JP2 can be used to measure current consumption by the Target CPU. If you do not intent to measure this current, leave JP2 ON (short-circuit).
+JP2 can be used to measure current consumption by the Target CPU. If you do not intend to measure this current, leave JP2 ON (short-circuit).
 
 # Resources #
 
