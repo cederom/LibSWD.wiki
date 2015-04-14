@@ -6,11 +6,12 @@ This is a workbench for testing LibSWD on 32F0308DISCOVERY..
 
 In order to test LibSWD with external Interface on 32F0308DISCOVERY:
 * Connect your Interface to CN3/SWD connector signals.
+* Connect Interface buffers reference voltage to VDD pin (NOT CN3 connector).
 * Set CN2 to ON/Short to route connector to Target CPU.
 * Solder SB13 to keep ST-LINK in reset state.
 
 Remember to:
-* provide VDD_TARGET to the Interface buffers (to get corret voltage levels).
+* provide Vref to the Interface buffers (to get correct voltage levels) - CN3 does NOT provide a reference VDD voltage.
 * power-down devices before rewire.
 * connect GND signal first.
 * power Target Board with MiniUSB connection.
@@ -23,7 +24,7 @@ DevelKit comes with on-board debug interface (ST-LINK/V2) working in SWD only mo
 
 ## CN3 SWD Connector ##
 
-* 1: VDD_TARGET (VDD from application)
+* 1: VDD_TARGET (VDD **INPUT** from application)
 * 2: SWCLK (SWD clock)
 * 3: GND (Ground)
 * 4: SWDIO (SWD data input/output)
