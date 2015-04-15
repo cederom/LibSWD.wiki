@@ -5,10 +5,10 @@ This is a workbench for testing LibSWD on 32F0308DISCOVERY..
 ## Bypass ST-LINK ##
 
 In order to test LibSWD with external Interface on 32F0308DISCOVERY:
+* Solder SB13 to keep ST-LINK in reset state.
+* Set CN2 to ON/Short to route connector to Target CPU.
 * Connect your Interface to CN3/SWD connector signals.
 * Connect Interface buffers reference voltage to VDD pin (NOT CN3 connector).
-* Set CN2 to ON/Short to route connector to Target CPU.
-* Solder SB13 to keep ST-LINK in reset state.
 
 Remember to:
 * provide Vref to the Interface buffers (to get correct voltage levels) - CN3 does NOT provide a reference VDD voltage.
